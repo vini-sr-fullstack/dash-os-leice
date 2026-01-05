@@ -1,4 +1,4 @@
-# Brumadinho Public Finance Dashboard 📊
+# Dash OS Project - Leice Garcia 📊
 
 A modern, interactive dashboard for visualizing public finances of Brumadinho, featuring real-time data visualization, multi-language support, and theme customization.
 
